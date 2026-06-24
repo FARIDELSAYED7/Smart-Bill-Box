@@ -1,0 +1,30 @@
+{
+    "schedule": {
+        "slot_1": {
+            "time": "19:29",
+            "times": [
+                "19:29"
+            ],
+            "name": "banadol",
+            "pills_count": "5",
+            "max_pills": "5",
+            "refill_threshold": "3"
+        }
+    },
+    "history": [
+        {
+            "ts": "2025-12-22 19:28:14",
+            "type": "save",
+            "slot": "slot_1",
+            "name": "banadol",
+            "time": "19:29"
+        }
+    ],
+    "analytics": {
+        "taken": 0,
+        "missed": 0,
+        "total": 0,
+        "adherence_percent": 0.0
+    },
+    "updated": "2025-12-22 19:28:18"
+}
